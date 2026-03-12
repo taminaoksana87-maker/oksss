@@ -1,0 +1,179 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Montserrat', sans-serif;
+color:#000;
+}
+
+/* центрирование */
+
+.center{
+padding-left: calc(50% - 600px);
+padding-right: calc(50% - 600px);
+}
+
+/* HERO */
+
+.hero-page{
+
+height:735px;
+background-image:url("images/hero.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+color:white;
+}
+
+/* HEADER */
+
+.header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding-top:30px;
+
+padding-bottom:30px;
+
+border-bottom:1px solid rgba(255,255,255,0.5);
+
+}
+
+.logo{
+
+font-size:24px;
+
+font-weight:700;
+
+}
+
+.nav a{
+
+margin-left:30px;
+
+color:white;
+
+text-decoration:none;
+
+font-size:16px;
+
+}
+
+/* HERO TEXT */
+
+.hero-content{
+
+margin-top:120px;
+
+max-width:400px;
+
+}
+
+.hero-content h1{
+
+font-size:56px;
+
+margin-bottom:20px;
+
+}
+
+.hero-content p{
+
+font-size:16px;
+
+margin-bottom:20px;
+
+}
+
+.catalog-link{
+
+color:white;
+
+text-decoration:underline;
+
+}
+
+/* PRODUCTS */
+
+.products{
+
+padding-top:60px;
+
+padding-bottom:60px;
+
+}
+
+.title{
+
+font-size:32px;
+
+margin-bottom:40px;
+
+}
+
+/* карточки */
+
+.product-box{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:30px;
+
+}
+
+.product{
+
+width:370px;
+
+}
+
+.product img{
+
+width:100%;
+
+margin-bottom:15px;
+
+}
+
+.product h3{
+
+margin-bottom:10px;
+
+}
+
+.product p{
+
+font-size:14px;
+
+color:#777;
+
+margin-bottom:10px;
+
+}
+
+.product span{
+
+font-weight:600;
+
+}
+
+/* FOOTER */
+
+.footer{
+
+background:#f7f6f6;
+
+padding:30px 0;
+
+text-align:center;
+
+}
